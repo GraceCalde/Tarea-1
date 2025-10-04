@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tarea #1 - Lógica Matemática y Proposicional
 **Universidad Galileo**  
 **Web Apps, Sección T**  
